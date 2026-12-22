@@ -68,15 +68,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=IceYuanyyy&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=IceYuanyyy&layout=compact&theme=tokyonight" />
-</p>
-
----
-
 ## 🔥 Streak Stats
 
 <p align="center">
