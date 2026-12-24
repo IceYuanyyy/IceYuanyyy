@@ -18,13 +18,14 @@
 
 ## 🚀 About Me
 
-- 🎓 Undergraduate at **Shandong Technology and Business University (SDTBU)**  
+- 🎓 Undergraduate at **Shandong Technology and Business University (SDTBU)**
 - 🧪 Core member & lead of **C4 Lab**
-- 💻 Focused on **Java Full Stack**, **AI Application Development**,**AI Agent**,**Vibe Coding**
+- 💻 Focused on **Java Full Stack**, **AI Application Development**, **AI Agents**, **Vibe Coding**
 - 🤖 Interested in **Machine Learning / Deep Learning**
-- 📚 Currently preparing for **2027 postgraduate entrance exam**
+- ✍️ Sharing my tech journey on [**My Blog**](https://www.icodey.top/)
+- 📚 Currently preparing for the **2027 postgraduate entrance exam**
 - 🌱 Believe in long-term growth & continuous delivery
-- 🎯 Dream Target:From SDTBU to WUT — one disciplined step at a time
+- 🎯 Dream Target: From SDTBU to WUT — one disciplined step at a time
 
 ---
 
